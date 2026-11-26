@@ -1,6 +1,6 @@
 Package: httk
-Version: 2.7.4
-Date: 2025-12-08
+Version: 3.0.0
+Date: 2026-11-23
 Title: High-Throughput Toxicokinetics
 Description: Pre-made models that can be rapidly tailored to various chemicals
              and species using chemical-specific in vitro data and physiological 
@@ -34,7 +34,7 @@ Description: Pre-made models that can be rapidly tailored to various chemicals
              dosimetry (also known as "RTK")
              (Wetmore et al., 2015 <doi:10.1093/toxsci/kfv171>).
 Authors@R: c(
-           person("John", "Wambaugh", email = "wambaugh.research@gmail.com", 
+           person("John", "Wambaugh", email = "John.Wambaugh@UL.org", 
              role = c("aut", "cre"),
              comment = c(ORCID = "0000-0002-4024-534X")), 
            person("Sarah", "Davidson-Fritz", email = "davidsonfritz.sarah@epa.gov", 
@@ -97,12 +97,9 @@ Authors@R: c(
 Depends: R (>= 2.10)
 Imports: deSolve, msm, data.table, survey, mvtnorm, truncnorm, stats,
         graphics, utils, magrittr, purrr, methods, Rdpack (>= 2.3),
-        ggplot2, dplyr
+        ggplot2, dplyr, tibble, stringr, tidyr
 RdMacros: Rdpack
-Suggests: knitr, rmarkdown, gplots, scales, EnvStats, MASS,
-        RColorBrewer, stringr, reshape, viridis, gmodels, colorspace,
-        cowplot, ggrepel, forcats, smatr, gridExtra, readxl, ks,
-        testthat, ggpubr, tidyverse
+Suggests: knitr, rmarkdown, readxl, ks, testthat, bench
 License: MIT + file LICENSE
 LazyData: true
 LazyDataCompression: xz
@@ -111,7 +108,6 @@ VignetteBuilder: knitr
 RoxygenNote: 7.3.3
 BugReports: https://github.com/USEPA/CompTox-ExpoCast-httk/issues
 NeedsCompilation: yes
-Packaged: 2025-12-08 16:30:38 UTC; WambaughJohn
 Author: John Wambaugh [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-4024-534X>),
   Sarah Davidson-Fritz [aut] (ORCID:
@@ -147,6 +143,7 @@ Author: John Wambaugh [aut, cre] (ORCID:
   Barbara Wetmore [ctb] (ORCID: <https://orcid.org/0000-0002-6878-5348>),
   Lily Whipple [ctb],
   Woodrow Setzer [ctb] (ORCID: <https://orcid.org/0000-0002-6709-9186>)
-Maintainer: John Wambaugh <wambaugh.research@gmail.com>
+Maintainer: John Wambaugh <John.Wambaugh@UL.org>
 Repository: CRAN
-Date/Publication: 2025-12-09 06:10:32 UTC
+Date/Publication: 2026-11-26 08:40:08 UTC
+Packaged: 2026-11-25 15:49:09 UTC; WambaughJohn

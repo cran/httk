@@ -52,20 +52,6 @@ convert concentrations from high-throughput screening experiments
 dosimetry (also known as "RTK")
 ([Wetmore et al., 2015](<https://doi.org/10.1093/toxsci/kfv171>)).
 
-## Chemical Insights
-
-UL Research Institutes’ Chemical Insights Research Institute (ULRI-CIRI) is an independent, non-profit research organization (501(c)(3)) dedicated to advancing the understanding of chemical exposures and their impacts on human health. Building on UL’s 130-year legacy in safety science, we are committed to producing peer-reviewed, open-access research that serves as a trusted resource for the public and scientific community.
-CIRI develops data and tools that adhere to the FAIR principles [Wilkinson et al. 2016](https://doi.org/10.1038/sdata.2016.18): Findable, Accessible, Interoperable, and Reusable. Our mission is to provide trustworthy, scientifically grounded predictions of chemical behavior.
-
-We emphasize rigorous scientific peer review, and best practices in software development and engineering:
-1. Wherever possible, we integrate existing, peer-reviewed data and tools.
-2. When creating new data or methods, we submit them to external peer review to ensure quality and credibility.
-3. We try to make our research open-source where possible, and use continuous integration and testing to ensure high-quality software
-
-Our goal is to inform standards, support evidence-based decision-making, and protect public health. We are passionate about advancing scientific discovery and applying it to real-world health challenges.
-
-Visit the [ULRI Chemical Insights](https://ul.org/institutes-offices/chemical-insights/) website for more information and our latest research updates.
-
 ## Getting Started
 
 For an introduction to R, see Irizarry (2022) "Introduction to Data Science": 
@@ -77,7 +63,7 @@ For an introduction to toxicokinetics, with examples in "httk", see Ring (2021) 
 ### Dependencies
 
 * Users will need the freely available R statistical computing language: <https://www.r-project.org/>
-* Users will likely want a development environment like RStudio: <https://posit.co/download/rstudio-desktop/>
+* Users will likely want a development environment like RStudio: <https://docs.posit.co/ide/user/download.html>
 * If you get the message "Error in library(X) : there is no package called 'X'" then you will need to install that package: 
 ```
 install.packages("X")
@@ -177,46 +163,59 @@ vignette(package = "httk")
 vignette("IntroToHTTK")
 ```
 
+## UL Research Institutes - Chemical Insights
+
+[UL Research Institutes](https://ul.org/) is a nonprofit safety-science organization whose legacy traces back to the historic Underwriters Laboratories, founded in 1894. For more than 130 years, the UL enterprise has been working toward the mission of a safer world. [Chemical Insights](https://ul.org/institutes-offices/chemical-insights/), one of six research institutes within ULRI, advances scientific understanding of how chemical exposures impact human health.
+
+We are committed to producing peer-reviewed, open-access research that serves as a trusted resource for the public and scientific community.
+
+We emphasize rigorous scientific peer review:
+
+1.	Wherever possible, we integrate existing, peer-reviewed data and tools.
+2.	When creating new data or methods, we submit them to external peer review to ensure quality and credibility.
+
+Our goal is to inform standards and support evidence-based decision-making to protect public health. We are passionate about advancing scientific discovery and applying it to real-world health challenges.
+
 ## Authors
 
 ### Principal Investigator 
-John Wambaugh [wambaugh.research@gmail.com]
+[John Wambaugh](mailto:John.Wambaugh@UL.org)
 
 ### EPA Lead Developer
-Caroline Ring [Ring.Caroline@epa.gov]
+[Caroline Ring](mailto:Ring.Caroline@epa.gov)
 
 ### Model Authors and Function Developers
-Robert Pearce,
-Sarah Davidson-Fritz [DavidsonFritz.Sarah@epa.gov]
-Greg Honda [honda.gregory@epa.gov], 
-Mark Sfeir, 
-Matt Linakis [MLINAKIS@ramboll.com],
-Dustin Kapraun [kapraun.dustin@epa.gov],
-Kimberly Truong [truong.kimberly@epa.gov],
-Colin Thomson [thomson.colin@epa.gov],
-Annabel Meade [aemeade7@gmail.com], and
-Celia Schacht [Schacht.Celia@epa.gov]
+[Robert Pearce](mailto:robertgraftonpearce@gmail.com),
+[Sarah Davidson-Fritz](mailto:DavidsonFritz.Sarah@epa.gov),
+[Greg Honda](mailto:honda.gregory@epa.gov), 
+[Mark Sfeir](mailto:sfeirma@gmail.com), 
+[Matt Linakis](mailto:MLINAKIS@ramboll.com),
+[Dustin Kapraun](mailto:kapraun.dustin@epa.gov),
+[Kimberly Truong](mailto:kttruong258@gmail.com),
+[Colin Thomson](mailto:thomson.colin@epa.gov),
+[Annabel Meade](mailto:ameade@ara.com), and
+[Celia Schacht](mailto:Schacht.Celia@epa.gov)
 
 ### Bug-Fixes, Vignette edits, and Parameter Values
-Todor Antonijevic [tantonijevic@toxstrategies.com], 
-Miyuki Breen, 
-Shannon Bell [Shannon.bell@inotivco.com], 
-Xiaoqing Chang [Xiaoqing.chang@inotivco.com], 
-Jimena Davis, 
-Elaina Kenyon,
-Gilberto Padilla Mercado [PadillaMercado.Gilberto@epa.gov],
-Katie Paul Friedman [Katie.PaulFriedman@UL.org],
-Nathan Pollesch [pollesch.nathan@epa.gov],
-Meredith Scherer [Scherer.Meredith@epa.gov],
-Noelle Sinski [Noelle.Sinski@icf.com],
-Nisha Sipes [sipes.nisha@epa.gov],
-James Sluka [jsluka@indiana.edu],  
-Caroline Stevens [Stevens.Caroline@epa.gov],
-Barbara Wetmore [wetmore.barbara@epa.gov], and
+[Todor Antonijevic](mailto:tantonijevic@toxstrategies.com), 
+[Miyuki Breen](mailto:mmsbreen@gmail.com), 
+[Shannon Bell](mailto:smbell@rti.org), 
+[Xiaoqing Chang](mailto:xiaoqing.chang@syngenta.com), 
+[Jimena Davis](mailto:jimena.davis@syngenta.com), 
+Elaina Kenyon (EPA, retired),
+[Gilberto Padilla Mercado](mailto:gilberto.padilla-mercado@ufz.de),
+[Katie Paul Friedman](mailto:Katie.PaulFriedman@UL.org),
+[Nathan Pollesch](mailto:pollesch.nathan@epa.gov),
+[Meredith Scherer](mailto:mscherer@unc.edu),
+[Noelle Sinski](mailto:Noelle.Sinski@icf.com),
+[Nisha Sipes](mailto:sipes.nisha@epa.gov),
+[James Sluka](mailto:jsluka@indiana.edu),  
+[Caroline Stevens](mailto:Stevens.Caroline@epa.gov),
+[Barbara Wetmore](mailto:wetmore.barbara@epa.gov), and
 Lily Whipple
 
 ### Statistical Expertise
-Woodrow Setzer
+Woodrow Setzer (EPA, retired)
 
 ## Disclaimer
 This software/application was initially developed by the U.S. Environmental Protection Agency (USEPA). No warranty expressed or implied is made regarding the accuracy or utility of the system, nor shall the act of distribution constitute any such warranty. The USEPA has relinquished control of the information and no longer has responsibility to protect the integrity, confidentiality or availability of the information. Any reference to specific commercial products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply their endorsement, recommendation or favoring by the USEPA.
